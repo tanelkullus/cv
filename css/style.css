@@ -51,6 +51,7 @@ header {
     object-fit: cover;
     object-position: center;
     display: block;
+    transition: opacity 0.3s ease-in-out;
 }
 
 header h1 {
