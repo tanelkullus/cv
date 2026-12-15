@@ -1,0 +1,11 @@
+{
+  "fName": "Toomas",
+  "lName": "Kask",
+  "age": 32,
+  "email": "toomas.kask@mail.ee",
+  "languages": [
+    "Eesti keel (emakeel)",
+    "Inglise keel (C1)",
+    "Vene keel (A2)"
+  ]
+}

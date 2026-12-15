@@ -21,3 +21,25 @@ targetImage.addEventListener('click', () => {
     //ctrl + A ja shift + alt + F --- teeb korrektse formaadi!
 
 });
+
+const fNameSpan = document.querySelector('#fName');
+const lNameSpan = document.querySelector('#lName');
+const ageSpan = document.querySelector('#age');
+const emailSpan = document.querySelector('#email');
+const languagesList = document.querySelector('#languages');
+
+fetch('person.json')
+    .then(response => response.json())
+    .then(person => {
+        fNameSpan.textContent = person.fName;
+        lNameSpan.textContent = person.lName;
+        ageSpan.textContent = person.age;
+        emailSpan.textContent = person.email;
+
+        person.languages.forEach(language => {
+            const li = document.createElement('li');
+            li.textContent = language;
+            languagesList.appendChild(li);
+        });
+    })
+    .catch(error => console.error('Viga JSON-faili lugemisel:', error));
