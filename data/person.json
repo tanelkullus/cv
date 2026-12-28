@@ -2,7 +2,9 @@
   "fName": "Toomas",
   "lName": "Kask",
   "age": 32,
+  "phone": "+372 5551 2345",
   "email": "toomas.kask@mail.ee",
+  "location": "Tallinn / Harjumaa",
   "languages": [
     "Eesti keel (emakeel)",
     "Inglise keel (C1)",

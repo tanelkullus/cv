@@ -40,7 +40,7 @@
 
         <header>
 
-            <div class="busdriver-image">
+            <!-- <div class="busdriver-image">
                 <img src="images/1.jpg" alt="busdriver">
             </div>
 
@@ -61,6 +61,30 @@
                     
                     <li>Vanus: <span id="age"></span></li>
                     <li>Asukoht: Tallinn / Harjumaa</li>
+                </ul>
+            </div> -->
+
+            <div class="busdriver-image">
+                <img src="images/1.jpg" alt="busdriver">
+            </div>
+
+            <h1><%= person.fName %> <%= person.lName %></h1>
+            <p class="job-title">Kutseline Bussijuht (D-kategooria)</p>
+
+            <hr>
+
+            <div class="contact-details">
+                <ul class="contact-details-elements">
+                    <li>Tel: <%= person.phone %></li>
+
+                    <hr>
+
+                    <li>E-post: <%= person.email %></li>
+
+                    <hr>
+
+                    <li>Vanus: <%= person.age %></li>
+                    <li>Asukoht: <%= person.location %></li>
                 </ul>
             </div>
 
@@ -115,7 +139,13 @@
 
                     </ul> -->
 
+                    <!-- <ul id="languages" class="haridus-kvalifikatsioon-keeleoskus-töökogemus-keeleoskus-list">
+                    </ul> -->
+
                     <ul id="languages" class="haridus-kvalifikatsioon-keeleoskus-töökogemus-keeleoskus-list">
+                        <% person.languages.forEach(language => { %>
+                            <li><%= language %></li>
+                        <% }) %>
                     </ul>
 
                 </div>
